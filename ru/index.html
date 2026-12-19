@@ -18,29 +18,39 @@
 <meta property="og:image" content="https://maxaxa.app/assets/og-ru.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Знак Maxaxa — партия в крестики-нолики — и слова «Маленькие игры. Ход за ходом.»">
 <meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="sr_RS">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maxaxa — маленькие игры для детей и взрослых">
+<meta name="twitter:description" content="Maxaxa — маленькая семейная студия: мы с женой делаем приложения и игры для Android для детей и взрослых.">
+<meta name="twitter:image" content="https://maxaxa.app/assets/og-ru.png">
+<meta name="twitter:image:alt" content="Знак Maxaxa — партия в крестики-нолики — и слова «Маленькие игры. Ход за ходом.»">
 <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A1720" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('mx-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/Comfortaa-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/GolosText-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://maxaxa.app/#org", "name": "Maxaxa", "url": "https://maxaxa.app/", "logo": "https://maxaxa.app/apple-touch-icon.png", "description": "Maxaxa — маленькая семейная студия: мы с женой делаем приложения и игры для Android для детей и взрослых."}, {"@type": "WebSite", "@id": "https://maxaxa.app/ru/#site", "name": "Maxaxa", "url": "https://maxaxa.app/ru/", "inLanguage": "ru", "publisher": {"@id": "https://maxaxa.app/#org"}}]}</script>
 </head>
 <body>
 <div class="wrap">
   <header>
     <a class="brand" href="/ru/" aria-label="Maxaxa, на главную">
-      <img class="lt" src="/assets/img/mark-light-transparent.svg" alt="">
-      <img class="dk" src="/assets/img/mark-dark-transparent.svg" alt="">
+      <img class="lt" src="/assets/img/mark-light-transparent.svg" alt="" width="40" height="40">
+      <img class="dk" src="/assets/img/mark-dark-transparent.svg" alt="" width="40" height="40">
       maxaxa
     </a>
     <nav>
       <a class="navlink" href="/ru/#games">Игры</a>
       <a class="navlink" href="/ru/#about">О студии</a>
-      <a class="navlink" href="#contact">Связь</a>
+      <a class="navlink" href="#write">Связь</a>
       <span class="langs-nav"><a href="/" hreflang="en" lang="en">EN</a><a href="/ru/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/sr/" hreflang="sr" lang="sr">SR</a></span>
       <button class="toggle" id="theme" type="button" aria-label="Сменить тему" title="Сменить тему">
         <svg class="moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -58,6 +68,7 @@
     <div>
       <h1 class="say">Маленькие игры. <em>Ход за&nbsp;ходом.</em></h1>
       <p class="lead">Maxaxa — маленькая семейная студия. Мы с женой делаем игры и приложения для Android в самых разных жанрах. Начали с азбуки для малышей, а дальше будет ещё много всего — и для детей, и для взрослых.</p>
+      <p class="news-p"><a class="news g-bukvar" href="/ru/bukvar/"><span class="dot" aria-hidden="true"></span>Новое: «Буквар» в Google Play<span class="arr" aria-hidden="true"> →</span></a></p>
       <p class="reads">По-русски читается <b>«махаха»</b>, то есть смех. Греки тоже смеются «xaxa».</p>
     </div>
   </section>
@@ -67,56 +78,75 @@
       <h2>Партия идёт</h2>
       <p>Первый ход сделан. Следующий — новая игра.</p>
     </div>
-    <div class="board" id="board">
-      <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M33.5 1Q32.6 50 34.0 99"/><path d="M66.8 1.5Q67.6 50 66.4 98.5"/>
-        <path d="M1 33.4Q50 34.4 99 33.0"/><path d="M1.5 66.8Q50 65.9 98.5 67.2"/>
-        <path class="win2" pathLength="1" d="M94 6Q50.5 49.5 6 94"/>
-      </svg>
-
-      <div class="cell idle"><div class="empty"><span class="ghost">x</span></div></div>
-      <div class="cell idle"><div class="empty"><span class="ghost played">m</span></div></div>
-      <div class="cell">
-        <article class="card kid">
-          <div class="top">
-            <img class="icon" src="/assets/img/bukvar-icon.webp" alt="Иконка «Буквара»: котёнок над открытой книгой" width="64" height="64">
-            <div><div class="eyebrow">Для детей · 4+</div><h3>Буквар</h3></div>
+    <div class="games">
+      <div class="showcase" data-reveal>
+        <article class="game kid g-bukvar" style="--i:0">
+          <div class="game-info">
+            <div class="top">
+              <img class="icon" src="/assets/img/bukvar/icon-128.webp" alt="Иконка «Буквара»: котёнок в очках с буквой А на фоне радуги" width="64" height="64" style="view-transition-name:icon-bukvar">
+              <div><div class="eyebrow">Для детей · 4+</div><h3 style="view-transition-name:name-bukvar"><a class="stretch" href="/ru/bukvar/">Буквар</a></h3></div>
+            </div>
+            <p>Азбука для малышей, которые ещё не читают. Буква за буквой по карте-путешествию: всё объясняют картинки и голос, читать не нужно.</p>
+            <ul class="hfacts" aria-label="В приложении"><li style="--n:0"><a href="/ru/bukvar/#lesson">30 букв</a></li><li style="--n:1"><a href="/ru/bukvar/#games">8 мини-игр</a></li><li style="--n:2"><a href="/ru/bukvar/#parent">Статистика для родителей</a></li></ul>
+            <p class="langs">Буквы сербского, хорватского и боснийского</p>
+            <div class="status">Уже вышел</div>
+            <div class="links"><a class="badge-link" href="https://play.google.com/store/apps/details?id=com.maxaxa.bukvar" rel="noopener"><img src="/assets/img/badges/google-play-ru.png" width="175" height="52" alt="Скачать из Google Play"></a><a class="more" href="/ru/bukvar/">Подробнее →</a><a class="pol" href="/privacy/bukvar/">Политика конфиденциальности</a></div>
           </div>
-          <p>Азбука для малышей, которые ещё не читают. Буква за буквой по карте-путешествию: всё объясняют картинки и голос, читать не нужно.</p>
-          <p class="langs">Буквы сербского, хорватского и боснийского</p>
-          <div class="status">Уже вышел</div>
-          <div class="links">
-            <a class="btn" href="https://play.google.com/store/apps/details?id=com.maxaxa.bukvar" rel="noopener">Скачать в Google Play</a>
-            <a class="pol" href="/privacy/bukvar/">Политика конфиденциальности</a>
+          <a class="fan" href="/ru/bukvar/" tabindex="-1" aria-hidden="true" data-reveal data-parallax><i class="fan-blob" style="--blob:url(/assets/img/bukvar/blob-mint.webp)"></i><div class="phone" style="--i:0"><img src="/assets/img/bukvar/shot-games-240.webp" srcset="/assets/img/bukvar/shot-games-240.webp 240w, /assets/img/bukvar/shot-games-480.webp 480w" sizes="120px" width="480" height="984" alt="" loading="lazy" decoding="async"></div><div class="phone" style="--i:1"><img src="/assets/img/bukvar/shot-map-240.webp" srcset="/assets/img/bukvar/shot-map-240.webp 240w, /assets/img/bukvar/shot-map-480.webp 480w" sizes="120px" width="480" height="984" alt="" loading="lazy" decoding="async"></div><div class="phone" style="--i:2"><img src="/assets/img/bukvar/shot-collection-240.webp" srcset="/assets/img/bukvar/shot-collection-240.webp 240w, /assets/img/bukvar/shot-collection-480.webp 480w" sizes="120px" width="480" height="984" alt="" loading="lazy" decoding="async"></div><span class="cap">30 букв в 9 этапах</span></a>
+        </article>
+        <article class="game teaser adult" id="next" style="--i:1">
+          <div class="game-info">
+            <div class="eyebrow">Скоро</div>
+            <h3>Следующий ход</h3>
+            <p>Экшн в духе «беги и стреляй»: выбирай героя, бери пушку побольше и выходи на боссов — можно вдвоём.</p>
+            <div class="status dev">В разработке</div>
           </div>
+          <div class="teaser-art" style="aspect-ratio:1220/511" data-reveal><img src="/assets/img/next/teaser-610.webp" srcset="/assets/img/next/teaser-610.webp 610w, /assets/img/next/teaser-1220.webp 1220w" sizes="(max-width:640px) 100vw, 1160px" width="1220" height="511" alt="Кадр из новой игры: два героя против огромного босса-колеса" loading="lazy" decoding="async"></div>
         </article>
       </div>
-
-      <div class="cell idle"><div class="empty"><span class="ghost played">x</span></div></div>
-      <div class="cell next">
-        <div class="empty">
-          <span class="ghost">a</span>
-          <span class="n">Следующий ход</span>
-          <p>Центр — победная клетка, как в нашем знаке. Какая игра встанет сюда, пока секрет.</p>
+      <figure class="mini" aria-label="Доска из нашего знака: каждая игра — ход">
+        <div class="mini-board" aria-hidden="true" data-reveal style="--n:1">
+        <svg class="lines" viewBox="0 0 100 100"><path pathLength="1" d="M33.5 2Q32.6 50 34 98"/><path pathLength="1" d="M66.8 2.5Q67.6 50 66.4 97.5"/><path pathLength="1" d="M2 33.4Q50 34.4 98 33"/><path pathLength="1" d="M2.5 66.8Q50 65.9 97.5 67.2"/><path class="win" pathLength="1" d="M92 8Q50.5 49.5 8 92"/></svg>
+        <div class="mc"><span class="ghost">x</span></div>
+        <div class="mc"><span class="ghost played">m</span></div>
+        <a class="mc" href="/ru/bukvar/" tabindex="-1" style="--i:0"><img src="/assets/img/bukvar/icon-128.webp" width="64" height="64" alt=""></a>
+        <div class="mc"><span class="ghost played">x</span></div>
+        <a class="mc next" href="#next" tabindex="-1"><svg class="ring" viewBox="0 0 64 64"><mask id="ring-m"><circle class="draw" cx="32" cy="32" r="27" pathLength="1" stroke="white" stroke-width="12" fill="none" transform="rotate(-90 32 32)"/></mask><circle class="dash" cx="32" cy="32" r="27" mask="url(#ring-m)"/></svg></a>
+        <div class="mc"><span class="ghost played">x</span></div>
+        <div class="mc"><span class="ghost played">a</span></div>
+        <div class="mc"><span class="ghost">x</span></div>
+        <div class="mc"><span class="ghost">a</span></div>
         </div>
-      </div>
-      <div class="cell idle"><div class="empty"><span class="ghost played">x</span></div></div>
-
-      <div class="cell idle"><div class="empty"><span class="ghost played">a</span></div></div>
-      <div class="cell idle"><div class="empty"><span class="ghost">x</span></div></div>
-      <div class="cell idle"><div class="empty"><span class="ghost">a</span></div></div>
+        <figcaption><b>Следующий ход — уже в работе</b> Центр — победная клетка, как в нашем знаке.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="about" id="about">
-    <div>
-      <h2>О студии</h2>
-      <p>Maxaxa — это мы с женой, наше семейное хобби. Идеи придумываем вместе и вместе доводим до ума. Каждую игру сначала делаем для своей семьи, а потом выпускаем для всех.</p>
-      <p>Мы и сами много играем в видеоигры, и в свои тоже: каждую проходим вдвоём и ищем ошибки, прежде чем выпустить. Детские приложения понятны без чтения.</p>
-      <p>Знак студии придумала моя жена. Это настоящая партия в крестики-нолики, и порядок ходов в ней складывается в слово.</p>
+  <section class="how" id="how" aria-labelledby="how-h">
+    <div class="board-h">
+      <h2 id="how-h">Как мы делаем игры</h2>
+      <p>Четыре хода — от идеи до выхода.</p>
     </div>
-    <div>
-      <h3 class="moves-h">Как сыграна партия в знаке</h3>
+    <div class="steps-wrap">
+    <ol class="steps" data-reveal>
+      <li style="--i:0"><b aria-hidden="true">x</b><h3>Придумываем</h3><p>Придумываем идею вдвоём и сразу проверяем главное: весело ли играть.</p></li>
+      <li style="--i:1"><b aria-hidden="true">a</b><h3>Делаем</h3><p>Превращаем идею в игру — шаг за шагом, своими руками.</p></li>
+      <li style="--i:2"><b aria-hidden="true">x</b><h3>Тестируем всей семьёй</h3><p>Играем сами и с нашими детьми: проверяют и ищут ошибки и взрослые, и дети.</p></li>
+      <li style="--i:3"><b aria-hidden="true">a</b><h3>Выпускаем</h3><p>Выпускаем в Google Play — и продолжаем обновлять.</p></li>
+    </ol>
+    <svg class="steps-win" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 2.4Q50 1.2 99 2.2"/></svg>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h" data-reveal>
+    <div class="about-text" style="--i:0">
+      <h2 id="about-h">О студии</h2>
+      <p>Maxaxa — это мы с женой, наше семейное хобби. Мы и сами много играем в видеоигры, а каждую свою игру сначала делаем для своей семьи — и только потом для всех.</p>
+      <p>Студия началась 8 ноября 2026 года с работы над «Букварём», а 14 декабря он вышел в Google Play. Это был первый ход — следующие уже готовятся.</p>
+    </div>
+    <details class="sign" style="--i:1" open>
+      <summary>Почему знак такой?</summary>
+      <p>Знак студии придумала моя жена. Это настоящая партия в крестики-нолики, и порядок ходов в ней складывается в слово.</p>
       <p class="moves-p">Шесть ходов по порядку складываются в слово m-a-x-a-x-a. Их же видно в анимации вверху страницы.</p>
       <ol class="moves" aria-label="Как сыграна партия в знаке">
         <li><b>m</b><span>сверху по центру — первый ход</span></li>
@@ -126,15 +156,29 @@
         <li><b>x</b><span>справа — крестики не защищаются, а угрожают сами</span></li>
         <li><b>a</b><span>в центр: победа и защита одним ходом</span></li>
       </ol>
+    </details>
+  </section>
+
+  <section class="write" id="write" aria-labelledby="write-h" data-reveal>
+    <div class="write-cell" aria-hidden="true" style="--i:0"><svg viewBox="0 0 120 120"><path class="wg" pathLength="1" d="M42 10V110M78 10V110M10 42H110M10 78H110"/><path class="wx" d="M17 17l14 14M31 17L17 31M89 89l14 14M103 89l-14 14"/><circle class="wo" cx="96" cy="24" r="8"/><g class="wenv"><rect x="45" y="49" width="30" height="22" rx="4"/><path d="M46 51l14 10 14-10"/></g><circle class="wring" pathLength="1" cx="60" cy="60" r="23"/></svg></div>
+    <div class="write-text" style="--i:1">
+      <h2 id="write-h">Напишите нам</h2>
+      <p>Есть идея, вопрос или нашли ошибку? Пишите на любом языке — мы ответим.</p>
+      <p class="write-links"><a class="btn mail" href="#write" data-u="hornsdron" data-d="gmail.com">Написать нам</a>
+        <button type="button" class="copy" data-u="hornsdron" data-d="gmail.com" data-done="Скопировано">
+          <svg class="i-copy" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5.5 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="i-done" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" hidden><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="lbl" aria-live="polite">Скопировать адрес</span></button></p>
+      <noscript><p>Адрес: hornsdron [at] gmail.com</p></noscript>
     </div>
   </section>
 
   <footer id="contact">
-    <span class="contact">Связь: <a class="mail" href="mailto:hornsdron@gmail.com">Написать нам</a>
-      <button type="button" class="copy" id="copy-mail" data-addr="hornsdron@gmail.com" data-done="Скопировано">
+    <span class="contact">Связь: <a class="mail" href="#contact" data-u="hornsdron" data-d="gmail.com">Написать нам</a>
+      <button type="button" class="copy" data-u="hornsdron" data-d="gmail.com" data-done="Скопировано">
         <svg class="i-copy" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5.5 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <svg class="i-done" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" hidden><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="lbl" aria-live="polite">Скопировать адрес</span></button></span>
+        <span class="lbl" aria-live="polite">Скопировать адрес</span></button><noscript> Адрес: hornsdron [at] gmail.com</noscript></span>
     <nav aria-label="Политики конфиденциальности"><a href="/privacy/bukvar/">Конфиденциальность: Буквар</a></nav>
     <span>© 2026 Maxaxa</span>
   </footer>

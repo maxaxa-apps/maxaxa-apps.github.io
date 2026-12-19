@@ -18,29 +18,39 @@
 <meta property="og:image" content="https://maxaxa.app/assets/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Maxaxa logo, a game of tic-tac-toe, and the words “Small games. One move at a time.”">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="sr_RS">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maxaxa — small games for kids and grown-ups">
+<meta name="twitter:description" content="Maxaxa is a small family studio: my wife and I make Android apps and games for kids and adults.">
+<meta name="twitter:image" content="https://maxaxa.app/assets/og-en.png">
+<meta name="twitter:image:alt" content="The Maxaxa logo, a game of tic-tac-toe, and the words “Small games. One move at a time.”">
 <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1A1720" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('mx-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/Comfortaa-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/GolosText-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://maxaxa.app/#org", "name": "Maxaxa", "url": "https://maxaxa.app/", "logo": "https://maxaxa.app/apple-touch-icon.png", "description": "Maxaxa is a small family studio: my wife and I make Android apps and games for kids and adults."}, {"@type": "WebSite", "@id": "https://maxaxa.app/#site", "name": "Maxaxa", "url": "https://maxaxa.app/", "inLanguage": "en", "publisher": {"@id": "https://maxaxa.app/#org"}}]}</script>
 </head>
 <body>
 <div class="wrap">
   <header>
     <a class="brand" href="/" aria-label="Maxaxa, home page">
-      <img class="lt" src="/assets/img/mark-light-transparent.svg" alt="">
-      <img class="dk" src="/assets/img/mark-dark-transparent.svg" alt="">
+      <img class="lt" src="/assets/img/mark-light-transparent.svg" alt="" width="40" height="40">
+      <img class="dk" src="/assets/img/mark-dark-transparent.svg" alt="" width="40" height="40">
       maxaxa
     </a>
     <nav>
       <a class="navlink" href="/#games">Games</a>
       <a class="navlink" href="/#about">About</a>
-      <a class="navlink" href="#contact">Contact</a>
+      <a class="navlink" href="#write">Contact</a>
       <span class="langs-nav"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ru/" hreflang="ru" lang="ru">RU</a><a href="/sr/" hreflang="sr" lang="sr">SR</a></span>
       <button class="toggle" id="theme" type="button" aria-label="Switch theme" title="Switch theme">
         <svg class="moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -58,6 +68,7 @@
     <div>
       <h1 class="say">Small games. <em>One move at a time.</em></h1>
       <p class="lead">Maxaxa is a small family studio. My wife and I make Android games and apps in all sorts of genres. We started with an alphabet for little kids, and there is much more to come, for kids and grown-ups alike.</p>
+      <p class="news-p"><a class="news g-bukvar" href="/bukvar/"><span class="dot" aria-hidden="true"></span>New: Bukvar on Google Play<span class="arr" aria-hidden="true"> →</span></a></p>
       <p class="reads">Read in Cyrillic, it says <b>“makhakha”</b>, which is laughter. Greeks laugh “xaxa” too.</p>
     </div>
   </section>
@@ -67,56 +78,75 @@
       <h2>The game is on</h2>
       <p>The first move is made. The next one is a new game.</p>
     </div>
-    <div class="board" id="board">
-      <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M33.5 1Q32.6 50 34.0 99"/><path d="M66.8 1.5Q67.6 50 66.4 98.5"/>
-        <path d="M1 33.4Q50 34.4 99 33.0"/><path d="M1.5 66.8Q50 65.9 98.5 67.2"/>
-        <path class="win2" pathLength="1" d="M94 6Q50.5 49.5 6 94"/>
-      </svg>
-
-      <div class="cell idle"><div class="empty"><span class="ghost">x</span></div></div>
-      <div class="cell idle"><div class="empty"><span class="ghost played">m</span></div></div>
-      <div class="cell">
-        <article class="card kid">
-          <div class="top">
-            <img class="icon" src="/assets/img/bukvar-icon.webp" alt="Bukvar icon: a kitten above an open book" width="64" height="64">
-            <div><div class="eyebrow">For kids · 4+</div><h3>Bukvar</h3></div>
+    <div class="games">
+      <div class="showcase" data-reveal>
+        <article class="game kid g-bukvar" style="--i:0">
+          <div class="game-info">
+            <div class="top">
+              <img class="icon" src="/assets/img/bukvar/icon-128.webp" alt="Bukvar icon: a kitten in glasses with the letter A on a rainbow" width="64" height="64" style="view-transition-name:icon-bukvar">
+              <div><div class="eyebrow">For kids · 4+</div><h3 style="view-transition-name:name-bukvar"><a class="stretch" href="/bukvar/">Bukvar</a></h3></div>
+            </div>
+            <p>An alphabet app for little ones who can't read yet. Letter by letter across a journey map, with pictures and a voice explaining everything, so no reading is needed.</p>
+            <ul class="hfacts" aria-label="In the app"><li style="--n:0"><a href="/bukvar/#lesson">30 letters</a></li><li style="--n:1"><a href="/bukvar/#games">8 mini-games</a></li><li style="--n:2"><a href="/bukvar/#parent">Stats for parents</a></li></ul>
+            <p class="langs">Letters in Serbian, Croatian and Bosnian</p>
+            <div class="status">Out now</div>
+            <div class="links"><a class="badge-link" href="https://play.google.com/store/apps/details?id=com.maxaxa.bukvar" rel="noopener"><img src="/assets/img/badges/google-play-en.png" width="175" height="52" alt="Get it on Google Play"></a><a class="more" href="/bukvar/">Details →</a><a class="pol" href="/privacy/bukvar/">Privacy policy</a></div>
           </div>
-          <p>An alphabet app for little ones who can't read yet. Letter by letter across a journey map, with pictures and a voice explaining everything, so no reading is needed.</p>
-          <p class="langs">Letters in Serbian, Croatian and Bosnian</p>
-          <div class="status">Out now</div>
-          <div class="links">
-            <a class="btn" href="https://play.google.com/store/apps/details?id=com.maxaxa.bukvar" rel="noopener">Get it on Google Play</a>
-            <a class="pol" href="/privacy/bukvar/">Privacy policy</a>
+          <a class="fan" href="/bukvar/" tabindex="-1" aria-hidden="true" data-reveal data-parallax><i class="fan-blob" style="--blob:url(/assets/img/bukvar/blob-mint.webp)"></i><div class="phone" style="--i:0"><img src="/assets/img/bukvar/shot-games-240.webp" srcset="/assets/img/bukvar/shot-games-240.webp 240w, /assets/img/bukvar/shot-games-480.webp 480w" sizes="120px" width="480" height="984" alt="" loading="lazy" decoding="async"></div><div class="phone" style="--i:1"><img src="/assets/img/bukvar/shot-map-240.webp" srcset="/assets/img/bukvar/shot-map-240.webp 240w, /assets/img/bukvar/shot-map-480.webp 480w" sizes="120px" width="480" height="984" alt="" loading="lazy" decoding="async"></div><div class="phone" style="--i:2"><img src="/assets/img/bukvar/shot-collection-240.webp" srcset="/assets/img/bukvar/shot-collection-240.webp 240w, /assets/img/bukvar/shot-collection-480.webp 480w" sizes="120px" width="480" height="984" alt="" loading="lazy" decoding="async"></div><span class="cap">30 letters in 9 stages</span></a>
+        </article>
+        <article class="game teaser adult" id="next" style="--i:1">
+          <div class="game-info">
+            <div class="eyebrow">Coming soon</div>
+            <h3>Next move</h3>
+            <p>A run-and-gun action game: pick your hero, grab a bigger gun and take on the bosses — you can play as a pair.</p>
+            <div class="status dev">In development</div>
           </div>
+          <div class="teaser-art" style="aspect-ratio:1220/511" data-reveal><img src="/assets/img/next/teaser-610.webp" srcset="/assets/img/next/teaser-610.webp 610w, /assets/img/next/teaser-1220.webp 1220w" sizes="(max-width:640px) 100vw, 1160px" width="1220" height="511" alt="A frame from the new game: two heroes take on a giant wheel boss" loading="lazy" decoding="async"></div>
         </article>
       </div>
-
-      <div class="cell idle"><div class="empty"><span class="ghost played">x</span></div></div>
-      <div class="cell next">
-        <div class="empty">
-          <span class="ghost">a</span>
-          <span class="n">Next move</span>
-          <p>The centre is the winning square, just like in our logo. Which game goes here is still a secret.</p>
+      <figure class="mini" aria-label="Board from our logo: every game is a move">
+        <div class="mini-board" aria-hidden="true" data-reveal style="--n:1">
+        <svg class="lines" viewBox="0 0 100 100"><path pathLength="1" d="M33.5 2Q32.6 50 34 98"/><path pathLength="1" d="M66.8 2.5Q67.6 50 66.4 97.5"/><path pathLength="1" d="M2 33.4Q50 34.4 98 33"/><path pathLength="1" d="M2.5 66.8Q50 65.9 97.5 67.2"/><path class="win" pathLength="1" d="M92 8Q50.5 49.5 8 92"/></svg>
+        <div class="mc"><span class="ghost">x</span></div>
+        <div class="mc"><span class="ghost played">m</span></div>
+        <a class="mc" href="/bukvar/" tabindex="-1" style="--i:0"><img src="/assets/img/bukvar/icon-128.webp" width="64" height="64" alt=""></a>
+        <div class="mc"><span class="ghost played">x</span></div>
+        <a class="mc next" href="#next" tabindex="-1"><svg class="ring" viewBox="0 0 64 64"><mask id="ring-m"><circle class="draw" cx="32" cy="32" r="27" pathLength="1" stroke="white" stroke-width="12" fill="none" transform="rotate(-90 32 32)"/></mask><circle class="dash" cx="32" cy="32" r="27" mask="url(#ring-m)"/></svg></a>
+        <div class="mc"><span class="ghost played">x</span></div>
+        <div class="mc"><span class="ghost played">a</span></div>
+        <div class="mc"><span class="ghost">x</span></div>
+        <div class="mc"><span class="ghost">a</span></div>
         </div>
-      </div>
-      <div class="cell idle"><div class="empty"><span class="ghost played">x</span></div></div>
-
-      <div class="cell idle"><div class="empty"><span class="ghost played">a</span></div></div>
-      <div class="cell idle"><div class="empty"><span class="ghost">x</span></div></div>
-      <div class="cell idle"><div class="empty"><span class="ghost">a</span></div></div>
+        <figcaption><b>Next move: already in the works</b> The centre is the winning square, just like in our logo.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="about" id="about">
-    <div>
-      <h2>About</h2>
-      <p>Maxaxa is the two of us, my wife and me, and it is our family hobby. We come up with ideas together and polish them together. Every game is made for our own family first, and then released for everyone.</p>
-      <p>We play a lot of video games ourselves, our own included: we play through each one together and hunt for bugs before it ships. The kids' apps need no reading.</p>
-      <p>The studio logo was my wife's idea. It is a real game of tic-tac-toe, and the order of the moves spells the word.</p>
+  <section class="how" id="how" aria-labelledby="how-h">
+    <div class="board-h">
+      <h2 id="how-h">How we make games</h2>
+      <p>Four moves, from an idea to release.</p>
     </div>
-    <div>
-      <h3 class="moves-h">How the game in the logo was played</h3>
+    <div class="steps-wrap">
+    <ol class="steps" data-reveal>
+      <li style="--i:0"><b aria-hidden="true">x</b><h3>Dream it up</h3><p>We come up with an idea together and check the main thing first: is it fun to play?</p></li>
+      <li style="--i:1"><b aria-hidden="true">a</b><h3>Build it</h3><p>We turn the idea into a game step by step, with our own hands.</p></li>
+      <li style="--i:2"><b aria-hidden="true">x</b><h3>Family playtest</h3><p>We play it ourselves and with our kids: grown-ups and children both test it and hunt for bugs.</p></li>
+      <li style="--i:3"><b aria-hidden="true">a</b><h3>Ship it</h3><p>We release it on Google Play, and then keep updating it.</p></li>
+    </ol>
+    <svg class="steps-win" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 2.4Q50 1.2 99 2.2"/></svg>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h" data-reveal>
+    <div class="about-text" style="--i:0">
+      <h2 id="about-h">About</h2>
+      <p>Maxaxa is the two of us, my wife and me, and it is our family hobby. We play a lot of video games ourselves, and every game we make is for our own family first, then for everyone.</p>
+      <p>The studio began on 8 November 2026, when we started work on Bukvar, and on 14 December it came out on Google Play. That was the first move, and the next ones are already on the way.</p>
+    </div>
+    <details class="sign" style="--i:1" open>
+      <summary>Why does the logo look like that?</summary>
+      <p>The studio logo was my wife's idea. It is a real game of tic-tac-toe, and the order of the moves spells the word.</p>
       <p class="moves-p">Six moves, in order, spell m-a-x-a-x-a. You can watch them in the animation at the top of the page.</p>
       <ol class="moves" aria-label="How the game in the logo was played">
         <li><b>m</b><span>top centre: the first move</span></li>
@@ -126,15 +156,29 @@
         <li><b>x</b><span>right: x doesn't defend, it makes its own threat</span></li>
         <li><b>a</b><span>centre: wins and blocks in one move</span></li>
       </ol>
+    </details>
+  </section>
+
+  <section class="write" id="write" aria-labelledby="write-h" data-reveal>
+    <div class="write-cell" aria-hidden="true" style="--i:0"><svg viewBox="0 0 120 120"><path class="wg" pathLength="1" d="M42 10V110M78 10V110M10 42H110M10 78H110"/><path class="wx" d="M17 17l14 14M31 17L17 31M89 89l14 14M103 89l-14 14"/><circle class="wo" cx="96" cy="24" r="8"/><g class="wenv"><rect x="45" y="49" width="30" height="22" rx="4"/><path d="M46 51l14 10 14-10"/></g><circle class="wring" pathLength="1" cx="60" cy="60" r="23"/></svg></div>
+    <div class="write-text" style="--i:1">
+      <h2 id="write-h">Write to us</h2>
+      <p>Got an idea, a question, or found a bug? Write in any language, and we will answer.</p>
+      <p class="write-links"><a class="btn mail" href="#write" data-u="hornsdron" data-d="gmail.com">Write to us</a>
+        <button type="button" class="copy" data-u="hornsdron" data-d="gmail.com" data-done="Copied">
+          <svg class="i-copy" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5.5 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="i-done" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" hidden><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="lbl" aria-live="polite">Copy address</span></button></p>
+      <noscript><p>Address: hornsdron [at] gmail.com</p></noscript>
     </div>
   </section>
 
   <footer id="contact">
-    <span class="contact">Contact: <a class="mail" href="mailto:hornsdron@gmail.com">Write to us</a>
-      <button type="button" class="copy" id="copy-mail" data-addr="hornsdron@gmail.com" data-done="Copied">
+    <span class="contact">Contact: <a class="mail" href="#contact" data-u="hornsdron" data-d="gmail.com">Write to us</a>
+      <button type="button" class="copy" data-u="hornsdron" data-d="gmail.com" data-done="Copied">
         <svg class="i-copy" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M5.5 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <svg class="i-done" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" hidden><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span class="lbl" aria-live="polite">Copy address</span></button></span>
+        <span class="lbl" aria-live="polite">Copy address</span></button><noscript> Address: hornsdron [at] gmail.com</noscript></span>
     <nav aria-label="Privacy policies"><a href="/privacy/bukvar/">Privacy: Bukvar</a></nav>
     <span>© 2026 Maxaxa</span>
   </footer>
